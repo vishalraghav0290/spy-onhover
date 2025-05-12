@@ -18,6 +18,7 @@ const fluidFragmentShader = `
   varying vec2 vUv;
   
   void main() {
+  
     vec4 prevState = texture2D(uPrevTrails, vUv);
     
     float newValue = prevState.r * uDecay;
